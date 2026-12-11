@@ -273,6 +273,8 @@ export const serverEnvShape = {
     SANDBOX_HOST_BACKEND: z.string().regex(/^[a-z][a-z0-9-]{0,31}$/).default("static"),
     /** Platform sandbox credential (per-org BYO tokens override via org secrets). */
     PI_POD_SANDBOX_TOKEN: z.string().optional(),
+    /** Platform Floo key for pods on the floo provider (per-org BYO keys override via org secrets). */
+    FLOO_KEY: z.string().optional(),
     /** Deployment-owned sandbox service wiring; user account config need not carry it. */
     PI_POD_SANDBOX_URL: SandboxServiceUrlSchema.default("http://pi-pod-sandbox:8433"),
     /**

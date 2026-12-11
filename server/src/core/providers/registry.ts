@@ -16,6 +16,7 @@ export type ProviderLoader = () => Promise<(config: Record<string, unknown>) => 
 
 const REGISTRY: Record<string, ProviderLoader> = {
   sandbox: async () => (await import("./sandbox.js")).createSandboxProvider,
+  floo: async () => (await import("./floo.js")).createFlooProvider,
   // Co-located pods: real construction happens in server wiring, which injects the
   // host-machine resolver; this entry exists so the name is a known provider everywhere
   // (deniedProviders validation, listings) and selecting it without placement fails loudly.
