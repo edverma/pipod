@@ -18,6 +18,10 @@ export const PROVIDER_META = {
     credentialEnv: "PI_POD_SANDBOX_TOKEN",
     dashboardUrl: "https://github.com/edverma/pipod/tree/main/sandbox#readme",
   },
+  floo: {
+    credentialEnv: "FLOO_KEY",
+    dashboardUrl: "https://getfloo.com",
+  },
 } as const satisfies Record<string, ProviderMeta>;
 
 export type BuiltinProviderName = keyof typeof PROVIDER_META;
