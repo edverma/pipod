@@ -33,7 +33,7 @@
     "@fastify/swagger": "^9.4.0",
     "@fastify/websocket": "^11.0.1",
     "@prometheus-io/client": "^0.16.1",
-    "cron-parser": "^5.6.2",
+    "cron-parser": "^5.10.1",
     "fastify": "^5.2.0",
     "fastify-type-provider-zod": "^4.0.2",
     "jose": "^5.10.0",
